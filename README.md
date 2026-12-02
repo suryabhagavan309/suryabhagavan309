@@ -1,21 +1,6 @@
-<table>
-  <tr>
-    <td width="240" align="center" valign="middle">
-      <img src="./avatar.png" width="148" alt="Vinnakota Surya Bhagavan" />
-      <br /><br />
-      <strong>Vinnakota Surya Bhagavan</strong>
-      <br />
-      <code>@suryabhagavan309</code>
-      <br /><br />
-      <sub>Aspiring AI Engineer<br />B.Tech CSE</sub>
-      <br /><br />
-      <a href="https://vinnakotasuryabhagavan.framer.website/"><strong>Portfolio &rarr;</strong></a>
-    </td>
-    <td valign="middle">
-      <img src="./neofetch.svg" width="600" alt="suryabhagavan309 — Neofetch Developer Profile: Vinnakota Surya Bhagavan, Aspiring AI Engineer (B.Tech CSE, India) specializing in Agentic AI, Generative AI, Full-Stack Development, and Data Analytics" />
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="./neofetch.svg" width="100%" alt="suryabhagavan309 — Neofetch Developer Profile with personal ASCII portrait of Vinnakota Surya Bhagavan, Aspiring AI Engineer (B.Tech CSE, India)" />
+</p>
 
 ---
 
