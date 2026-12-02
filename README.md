@@ -1,6 +1,21 @@
-<p align="center">
-  <img src="./neofetch.svg" width="100%" alt="suryabhagavan309 — Neofetch Developer Profile: Vinnakota Surya Bhagavan, Aspiring AI Engineer (B.Tech CSE, India) specializing in Agentic AI, Generative AI, Full-Stack Development, and Data Analytics" />
-</p>
+<table>
+  <tr>
+    <td width="240" align="center" valign="middle">
+      <img src="./avatar.png" width="148" alt="Vinnakota Surya Bhagavan" />
+      <br /><br />
+      <strong>Vinnakota Surya Bhagavan</strong>
+      <br />
+      <code>@suryabhagavan309</code>
+      <br /><br />
+      <sub>Aspiring AI Engineer<br />B.Tech CSE</sub>
+      <br /><br />
+      <a href="https://vinnakotasuryabhagavan.framer.website/"><strong>Portfolio &rarr;</strong></a>
+    </td>
+    <td valign="middle">
+      <img src="./neofetch.svg" width="600" alt="suryabhagavan309 — Neofetch Developer Profile: Vinnakota Surya Bhagavan, Aspiring AI Engineer (B.Tech CSE, India) specializing in Agentic AI, Generative AI, Full-Stack Development, and Data Analytics" />
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -29,6 +44,18 @@
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=suryabhagavan309&theme=dark&hide_border=true&background=0D1117&border=30363D&stroke=30363D&ring=3FB950&fire=F78166&currStreakNum=39C5CF&sideNums=58A6FF&currStreakLabel=3FB950&sideLabels=8B949E&dates=8B949E" alt="GitHub Contribution Streak" />
+</p>
+
+---
+
+### `$ ./contribution-snake.sh`
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/suryabhagavan309/suryabhagavan309/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/suryabhagavan309/suryabhagavan309/output/github-contribution-grid-snake.svg" />
+    <img src="https://raw.githubusercontent.com/suryabhagavan309/suryabhagavan309/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake Animation" width="100%" />
+  </picture>
 </p>
 
 ---
